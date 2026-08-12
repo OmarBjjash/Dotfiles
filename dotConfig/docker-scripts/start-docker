@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "Enabling and starting Docker..."
+
+# Enable both so they start on boot
+sudo systemctl enable docker.service docker.socket
+
+# Start the service and its socket right now
+sudo systemctl start docker.service docker.socket
+
+echo "Docker has been enabled and started."

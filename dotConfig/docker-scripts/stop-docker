@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "Stopping and disabling Docker..."
+
+# Stop the main service and its socket
+sudo systemctl stop docker.service docker.socket
+
+# Disable both so they do not start on boot
+sudo systemctl disable docker.service docker.socket
+
+echo "Docker has been completely stopped and disabled."

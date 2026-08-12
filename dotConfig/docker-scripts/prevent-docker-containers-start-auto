@@ -1,0 +1,8 @@
+#!/bin/bash
+
+echo "Preventing docker from starting containers automatically when it starts..."
+
+docker update --restart=no $(docker ps -a -q)
+
+echo "Done...!:)"
+
