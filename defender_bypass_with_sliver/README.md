@@ -55,7 +55,7 @@ python3 builder.py -l 192.168.1.5 -p 80
 python3 builder.py -h
 
 ```
-<img width="1441" height="710" alt="image" src="https://github.com/user-attachments/assets/6a171b11-a4b9-4b64-aa14-7182e32dbc3c" />
+<img width="1441" height="710" alt="image" src="https://github.com/OmarBjjash/Dotfiles/blob/main/defender_bypass_with_sliver/screenshot.png?raw=true" />
 
 * * * * *
 
